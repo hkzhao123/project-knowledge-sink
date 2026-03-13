@@ -1,0 +1,23 @@
+{
+  "name": "project-knowledge-sink",
+  "version": "1.0.0",
+  "description": "自动分析对话中的项目代码建议、风格偏好、架构设计理解，汇总到系统级CLAUDE.md中，让Claude Code长期契合用户的开发直觉。",
+  "main": "SKILL.md",
+  "scripts": {
+    "test": "python3 scripts/status.py"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "skill",
+    "knowledge-management",
+    "preferences",
+    "personalization"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/project-knowledge-sink.git"
+  }
+}
